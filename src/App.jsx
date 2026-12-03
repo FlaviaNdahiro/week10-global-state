@@ -19,7 +19,7 @@ import {
 
 import heroImg from "./assets/hero.png";
 import { useDestinations } from "./api/useDestinations";
-import { useAuth } from "./context/AuthContext";
+import { useAuth } from "./context/useAuth";
 
 import {
   activityAdded,

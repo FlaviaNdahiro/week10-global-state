@@ -1,6 +1,7 @@
+
 import {
   createContext,
-  useContext,
+  useCallback,
   useMemo,
   useState,
 } from "react";
@@ -13,18 +14,18 @@ export function AuthProvider({ children }) {
   const dispatch = useDispatch();
   const [user, setUser] = useState(null);
 
-  function login(name, email) {
+  const login = useCallback((name, email) => {
     setUser({ name, email });
-  }
+  }, []);
 
-  function logout() {
+  const logout = useCallback(() => {
     setUser(null);
     dispatch(loggedOut());
-  }
+  }, [dispatch]);
 
   const value = useMemo(
     () => ({ user, login, logout }),
-    [user]
+    [user, login, logout]
   );
 
   return (
@@ -34,12 +35,4 @@ export function AuthProvider({ children }) {
   );
 }
 
-export function useAuth() {
-  const context = useContext(AuthContext);
-
-  if (!context) {
-    throw new Error("useAuth must be used inside AuthProvider");
-  }
-
-  return context;
-}
+export default AuthContext;
