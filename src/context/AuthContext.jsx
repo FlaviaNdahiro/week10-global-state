@@ -1,14 +1,16 @@
-
 import {
   createContext,
   useContext,
   useMemo,
   useState,
 } from "react";
+import { useDispatch } from "react-redux";
+import { loggedOut } from "../app/actions";
 
 const AuthContext = createContext(null);
 
 export function AuthProvider({ children }) {
+  const dispatch = useDispatch();
   const [user, setUser] = useState(null);
 
   function login(name, email) {
@@ -17,6 +19,7 @@ export function AuthProvider({ children }) {
 
   function logout() {
     setUser(null);
+    dispatch(loggedOut());
   }
 
   const value = useMemo(
