@@ -1,16 +1,101 @@
-# React + Vite
+# Rwanda Explorer Trips
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A travel planning application that helps users explore destinations in Rwanda, organize trips, manage travel budgets, and submit booking requests.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Explore popular destinations across Rwanda.
+- View destination information and images.
+- Add and manage activities in a personal itinerary.
+- Organize travel plans by day.
+- Calculate total spending and remaining budget.
+- Track budget progress and overspending.
+- Submit booking requests with traveller information.
+- Manage user login and logout.
+- Save application state using localStorage.
+- Fetch destination data using React Query.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- Redux Toolkit
+- React Redux
+- React Query
+- React Router
+- Tailwind CSS
+- Lucide React
+- Vitest
+- React Testing Library
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/FlaviaNdahiro/week10-global-state.git
+```
+
+### 2. Navigate into the project
+
+```bash
+cd week10-global-state
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+## Testing
+
+Run the tests:
+
+```bash
+npm run test:run
+```
+
+Build the production version:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+src/
+├── api/
+├── app/
+├── components/
+├── context/
+├── features/
+│   ├── budget/
+│   ├── booking/
+│   ├── destinations/
+│   └── itinerary/
+├── hooks/
+├── tests/
+└── utils/
+```
+
+## Author
+
+**Flavia Ndahiro**
+
+Computer Networking Student  
+Adventist University of Central Africa (AUCA)
+
+GitHub: [FlaviaNdahiro](https://github.com/FlaviaNdahiro)
+
+---
+
+Built as an Advanced Frontend Web Development project.
